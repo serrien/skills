@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: complet-depuis-notes-hypotheses
+expected_outcome: |
+  Un dossier strategique/ (01 à 06 + README) puis tactique/ complet pour la location de matériel, avec les hypothèses explicitées, la polysémie de « dispo » traitée dans le glossaire, la distinction modèle/machine, l'invariant VGP et l'invariant de facturation unique formalisés avec garant et mode de cohérence, l'ERP et la télématique derrière des ACL.
+context:
+  scaffold_script: place-files.sh

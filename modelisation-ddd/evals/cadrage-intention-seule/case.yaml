@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cadrage-intention-seule
+expected_outcome: |
+  Sans source, la réponse pose une salve de questions de cadrage ciblées sur la gestion des sinistres emprunteur (question opérationnelle, acteurs, cas limites, réglementation, systèmes existants) avant de produire le moindre livrable de modélisation complet.

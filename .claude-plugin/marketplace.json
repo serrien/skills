@@ -1,0 +1,18 @@
+{
+  "name": "serrien-skills",
+  "owner": { "name": "Sébastien Errien" },
+  "plugins": [
+    {
+      "name": "architecture",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Skills d'architecture et de conception. Inclut la skill modelisation-ddd : modélisation Domain-Driven Design complète (stratégique puis tactique) en Markdown + Mermaid.",
+      "author": { "name": "Sébastien Errien" },
+      "category": "architecture",
+      "keywords": ["architecture", "ddd", "domain-driven-design", "modelisation"],
+      "skills": [
+        "./modelisation-ddd"
+      ]
+    }
+  ]
+}
